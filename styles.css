@@ -1,0 +1,26 @@
+header {
+  text-align: center;
+  align-items: center;
+  font-family: sans-serif
+}
+.flyer-img {
+  width: 50;
+  border-radius: 10%;
+  align-items: center;
+}
+.flyer-title {
+  font-size: 3rem;
+  color: navy
+}
+.event-date {
+  font-size: 1.5rem;
+  color: darkred;
+}
+.event-location {
+  font-size: 1.5rem;
+  color: darkred;
+}
+.event-description {
+  font-size: 1rem;
+  color: navy;
+}
