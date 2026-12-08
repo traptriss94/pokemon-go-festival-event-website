@@ -1,0 +1,103 @@
+header {
+  text-align: center;
+  align-items: center;
+  font-family: sans-serif
+}
+
+.flyer-img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  object-fit: contain;
+  max-height: 650px;
+}
+
+.hp-title {
+  font-size: 3rem;
+  color: navy;
+  background-color: lightgoldenrodyellow;
+}
+
+.hp-event-info {
+  background-color: darkred;
+  font-size: 1.5rem;
+  color: azure;
+}
+
+
+html {
+  scroll-behavior: smooth;
+  background-color: papayawhip;
+}
+
+/* Jump-link banner styling */
+.jump-banner {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background-color: navy;
+  padding: 0.75rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.jump-banner a {
+  color: gold;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+}
+
+.jump-banner a:hover,
+.jump-banner a:focus-visible {
+  background-color: darkred;
+  color: papayawhip;
+}
+
+/* Prevents sticky banner from covering section headings */
+section {
+  scroll-margin-top: 4rem;
+  padding: 2rem 1rem;
+}
+
+hr {
+  border: none;
+  height: 16px;
+  /* Size of each Poké Ball */
+  background-image:
+    radial-gradient(circle at center,
+      #ffffff 0px,
+      #ffffff 2px,
+      /* White center button */
+      #222222 2.5px,
+      #222222 3.8px,
+      /* Black button ring */
+      transparent 4px),
+    linear-gradient(to bottom,
+      #cc0000 0%,
+      #cc0000 43%,
+      /* Red top half */
+      #222222 43%,
+      #222222 57%,
+      /* Black center stripe */
+      #ffffff 57%,
+      #ffffff 100%
+      /* White bottom half */
+    );
+  background-size: 28px 16px;
+  /* 28px = spacing between balls, 28px = ball height */
+  background-repeat: repeat-x;
+
+  /* Cuts each tile into a crisp circle with a dark border */
+  -webkit-mask-image: radial-gradient(circle at 14px 8px, #000 7.5px, transparent 8px);
+  mask-image: radial-gradient(circle at 14px 8px, #000 7.5px, transparent 8px);
+  -webkit-mask-size: 28px 16px;
+  mask-size: 28px 16px;
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+
+  margin: 2rem 0;
+}
