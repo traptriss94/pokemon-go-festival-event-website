@@ -20,10 +20,9 @@ header {
 
 .hp-event-info {
   background-color: darkred;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   color: azure;
 }
-
 
 html {
   scroll-behavior: smooth;
@@ -41,6 +40,7 @@ html {
   position: sticky;
   top: 0;
   z-index: 100;
+  font-size: 1.5rem;
 }
 
 .jump-banner a {
@@ -100,4 +100,12 @@ hr {
   mask-repeat: repeat-x;
 
   margin: 2rem 0;
+}
+
+.day-one-image {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  object-fit: contain;
+  max-height: 250px;
 }
