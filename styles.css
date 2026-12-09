@@ -20,9 +20,10 @@ header {
 
 .hp-event-info {
   background-color: darkred;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   color: azure;
 }
+
 
 html {
   scroll-behavior: smooth;
