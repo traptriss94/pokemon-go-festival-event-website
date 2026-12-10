@@ -112,47 +112,57 @@ hr {
   display: block;
   margin: 0 auto;
   max-width: 100%;
-  object-fit: contain;
+  object-fit: fill;
   max-height: 300px;
 }
 
 .daily-perk {
   background-color: navy;
-  color: gold;
-  padding: 5px 5px;
+  color: goldenrod;
+  padding: 10px;
   overflow-wrap: break-word;
-  font-size: 20px !important;
+  font-size: 1.2rem !important;
   border-radius: 25px;
-  border: 2px solid goldenrod;
+  border: 5px groove goldenrod;
+  text-align: center;
 
 
 }
 
 .daily-title {
-  color: navy;
-  font-size: 30px !important;
-  background-color: gold;
-  border: 2px solid darkgoldenrod;
-  box-shadow: 5px 5px goldenrod;
-  padding: 0;
+  color: darkred;
+  font-size: 28px !important;
+  background-color: goldenrod;
+  border: outset .2em darkgoldenrod;
+  padding: 5px 7px 5px 7px;
   margin: 0;
-  border-radius: 10px;
+  border-radius: 25px;
 }
 
 .daily-events {
   list-style: none;
-  color: azure;
+  color: goldenrod;
   background-color: darkred;
   padding: 5px 15px;
   overflow-wrap: break-word;
+  border: groove 5px goldenrod;
   border-radius: 30px;
-  font-size: 18px !important;
+  font-size: 1.2rem !important;
+  line-height: 1.5rem;
+  margin: 10px;
 }
 
-.events-container {
-  display: grid;
-  width: fit-content;
-  max-width: 90%;
-  margin: 0 auto;
-  text-align: center;
-}
+  .events-container {
+    display: grid;
+    width: fit-content;
+    max-width: 90%;
+    margin: 0 auto;
+    text-align: center;
+    filter: contrast(2);
+  }
+
+  .schedule-title {
+    font-size: 40px;
+    color: midnightblue;
+    text-align: center;
+  }
