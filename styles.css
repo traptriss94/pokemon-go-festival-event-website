@@ -1,14 +1,13 @@
 header {
   text-align: center;
-  align-items: center;
 }
 
 .flyer-img {
   display: block;
   margin: 0 auto;
-  max-width: 100%;
-  object-fit: contain;
-  max-height: 650px;
+  max-width: 100vw;
+  object-fit: fill;
+  max-height: 50vh;
 }
 
 .hp-title {
@@ -20,14 +19,17 @@ header {
 
 .hp-event-info {
   font-size: 1.8rem !important;
-  background-color: antiquewhite;
-  display: block;
+  background-color: burlywood;
+  display: inline-block;
   color: darkred;
-  margin: 0;
+  margin: 0 auto;
   text-align: center;
-  padding: 5 0 0 0;
+  padding: 25px 25px 0 25px;
   border: 10px solid transparent;
   border-image: url("transparents/pokemon-transparent-border.png") 175 / 75px / 0 stretch;
+  background-clip: padding-box;
+  width: fit-content;
+  
 }
 
 html {
@@ -61,7 +63,7 @@ html {
 .jump-banner a:hover,
 .jump-banner a:focus-visible {
   background-color: darkred;
-  color: papayawhip;
+  color: white;
 }
 
 /* Prevents sticky banner from covering section headings */
@@ -108,13 +110,13 @@ hr {
   -webkit-mask-repeat: repeat-x;
   mask-repeat: repeat-x;
 
-  margin: 50px 0;
+  margin: 20px 0;
   padding: 0;
 }
 
 .schedule-image {
   display: block;
-  margin: auto;
+  margin: 50px auto;
   max-width: 50vw;
   max-height: 40vh;
   object-fit: fill;
@@ -122,22 +124,20 @@ hr {
 }
 
 .daily-perk {
-  background-color: navy;
-  color: goldenrod;
+  background-color: midnightblue;
+  color: gold;
   padding: 10px;
   overflow-wrap: break-word;
-  font-size: 1.2rem !important;
+  font-size: 1.5rem !important;
   border-radius: 25px;
   border: ridge 5px goldenrod;
-  box-shadow: 3px 3px goldenrod;
 }
 
 .daily-title {
   color: darkred;
-  font-size: 28px !important;
+  font-size: 1.75rem !important;
   background-color: goldenrod;
-  border: ridge 5px darkred;
-  box-shadow: 3px 3px darkred;
+  border: ridge 5px firebrick;
   padding: 5px 7px 5px 7px;
   margin: 0;
   border-radius: 25px;
@@ -145,15 +145,14 @@ hr {
 
 .daily-events {
   list-style: none;
-  color: goldenrod;
-  background-color: darkred;
-  padding: 5px 15px;
+  color: midnightblue;
+  background-color: burlywood;
+  padding: 20px;
   overflow-wrap: break-word;
-  border: ridge 5px goldenrod;
-  box-shadow: 3px 3px goldenrod;
+  border: ridge 5px midnightblue;
   border-radius: 30px;
-  font-size: 1.2rem !important;
-  line-height: 1.5rem;
+  font-size: 1.5rem !important;
+  line-height: 2rem;
   margin: 10px;
 }
 
@@ -163,20 +162,60 @@ hr {
   max-width: 90%;
   margin: 0 auto;
   text-align: center;
-  filter: contrast(2);
 }
 
 .schedule-title {
-  font-size: 40px;
-  color: midnightblue;
+  font-size: 2rem;
+  color: firebrick;
+  background-color: burlywood;
+  border: 10px solid transparent;
+  border-image: url("transparents/pokemon-transparent-border.png") 185 / 75px / 0 stretch;
+  background-clip: padding-box;
+  max-width: fit-content;
+  padding: 40px;
+  display: block;
+  margin: 0 auto 75px auto;
   
 }
 
 .daily-image {
   max-height: 35vh;
   padding: 0;
-  margin: auto;
+  margin: 0 auto 25px auto;
   width: 50vw;
   object-fit: fill;
   display: block;
+}
+
+.schedule-link {
+  display: inline-block;
+  background-color: navy;
+  color: gold;
+  text-decoration: none;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  transition: 0.3s;
+  border: ridge 3px goldenrod;
+  width: fit-content;
+  
+}
+
+.schedule-link:hover {
+  background-color: darkred;
+  color: goldenrod;
+}
+
+.homepage-section {
+  display: inline-block;
+  text-align: center;
+  width: 100vw
+}
+
+.qaulifier {
+  background-color: goldenrod;
+  border-radius: 25px;
+  overflow-wrap: break-word;
+  font-weight: 600;
+  font-size: 1.2rem;
 }
