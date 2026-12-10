@@ -1,7 +1,6 @@
 header {
   text-align: center;
   align-items: center;
-  font-family: sans-serif
 }
 
 .flyer-img {
@@ -13,21 +12,24 @@ header {
 }
 
 .hp-title {
-  font-size: 3rem;
+  font-size: 2rem;
   color: navy;
-  background-color: lightgoldenrodyellow;
+  padding: 0px;
+  margin: 0px;
 }
 
 .hp-event-info {
   background-color: darkred;
   font-size: 1.5rem;
   color: azure;
+
 }
 
 
 html {
   scroll-behavior: smooth;
   background-color: papayawhip;
+  font-family: Arial, sans-serif;
 }
 
 /* Jump-link banner styling */
@@ -66,17 +68,18 @@ section {
 
 hr {
   border: none;
-  height: 16px;
+  height: 32px;
+
   /* Size of each Poké Ball */
   background-image:
     radial-gradient(circle at center,
       #ffffff 0px,
-      #ffffff 2px,
+      #ffffff 4px,
       /* White center button */
-      #222222 2.5px,
-      #222222 3.8px,
+      #222222 5px,
+      #222222 7.6px,
       /* Black button ring */
-      transparent 4px),
+      transparent 8px),
     linear-gradient(to bottom,
       #cc0000 0%,
       #cc0000 43%,
@@ -88,25 +91,68 @@ hr {
       #ffffff 100%
       /* White bottom half */
     );
-  background-size: 28px 16px;
-  /* 28px = spacing between balls, 28px = ball height */
+
+  background-size: 56px 32px;
+  /* 56px = spacing between balls, 32px = ball height */
   background-repeat: repeat-x;
 
   /* Cuts each tile into a crisp circle with a dark border */
-  -webkit-mask-image: radial-gradient(circle at 14px 8px, #000 7.5px, transparent 8px);
-  mask-image: radial-gradient(circle at 14px 8px, #000 7.5px, transparent 8px);
-  -webkit-mask-size: 28px 16px;
-  mask-size: 28px 16px;
+  -webkit-mask-image: radial-gradient(circle at 28px 16px, #000 15px, transparent 16px);
+  mask-image: radial-gradient(circle at 28px 16px, #000 15px, transparent 16px);
+  -webkit-mask-size: 56px 32px;
+  mask-size: 56px 32px;
   -webkit-mask-repeat: repeat-x;
   mask-repeat: repeat-x;
 
-  margin: 2rem 0;
+  margin: 50px 0;
+  padding: 0;
 }
 
-.day-one-image {
+.schedule-image {
   display: block;
   margin: 0 auto;
   max-width: 100%;
   object-fit: contain;
-  max-height: 250px;
+  max-height: 300px;
+}
+
+.daily-perk {
+  background-color: navy;
+  color: gold;
+  padding: 5px 5px;
+  overflow-wrap: break-word;
+  font-size: 20px !important;
+  border-radius: 25px;
+  border: 2px solid goldenrod;
+
+
+}
+
+.daily-title {
+  color: navy;
+  font-size: 30px !important;
+  background-color: gold;
+  border: 2px solid darkgoldenrod;
+  box-shadow: 5px 5px goldenrod;
+  padding: 0;
+  margin: 0;
+  border-radius: 10px;
+}
+
+.daily-events {
+  list-style: none;
+  color: azure;
+  background-color: darkred;
+  padding: 5px 15px;
+  overflow-wrap: break-word;
+  border-radius: 30px;
+  font-size: 18px !important;
+}
+
+.events-container {
+  display: grid;
+  width: fit-content;
+  max-width: 90%;
+  margin: 0 auto;
+  text-align: center;
 }
