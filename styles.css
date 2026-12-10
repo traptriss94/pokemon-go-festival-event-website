@@ -19,12 +19,16 @@ header {
 }
 
 .hp-event-info {
-  background-color: darkred;
-  font-size: 1.5rem;
-  color: azure;
-
+  font-size: 1.8rem !important;
+  background-color: antiquewhite;
+  display: block;
+  color: darkred;
+  margin: 0;
+  text-align: center;
+  padding: 5 0 0 0;
+  border: 10px solid transparent;
+  border-image: url("transparents/pokemon-transparent-border.png") 175 / 75px / 0 stretch;
 }
-
 
 html {
   scroll-behavior: smooth;
@@ -123,7 +127,8 @@ hr {
   overflow-wrap: break-word;
   font-size: 1.2rem !important;
   border-radius: 25px;
-  border: 5px groove goldenrod;
+  border: ridge 5px goldenrod;
+  box-shadow: 3px 3px goldenrod;
   text-align: center;
 
 
@@ -133,10 +138,12 @@ hr {
   color: darkred;
   font-size: 28px !important;
   background-color: goldenrod;
-  border: outset .2em darkgoldenrod;
+  border: ridge 5px darkred;
+  box-shadow: 3px 3px darkred;
   padding: 5px 7px 5px 7px;
   margin: 0;
   border-radius: 25px;
+
 }
 
 .daily-events {
@@ -145,24 +152,25 @@ hr {
   background-color: darkred;
   padding: 5px 15px;
   overflow-wrap: break-word;
-  border: groove 5px goldenrod;
+  border: ridge 5px goldenrod;
+  box-shadow: 3px 3px goldenrod;
   border-radius: 30px;
   font-size: 1.2rem !important;
   line-height: 1.5rem;
   margin: 10px;
 }
 
-  .events-container {
-    display: grid;
-    width: fit-content;
-    max-width: 90%;
-    margin: 0 auto;
-    text-align: center;
-    filter: contrast(2);
-  }
+.events-container {
+  display: grid;
+  width: fit-content;
+  max-width: 90%;
+  margin: 0 auto;
+  text-align: center;
+  filter: contrast(2);
+}
 
-  .schedule-title {
-    font-size: 40px;
-    color: midnightblue;
-    text-align: center;
-  }
+.schedule-title {
+  font-size: 40px;
+  color: midnightblue;
+  text-align: center;
+}
