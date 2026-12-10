@@ -114,10 +114,11 @@ hr {
 
 .schedule-image {
   display: block;
-  margin: 0 auto;
-  max-width: 100%;
+  margin: auto;
+  max-width: 50vw;
+  max-height: 40vh;
   object-fit: fill;
-  max-height: 300px;
+  padding: 0;
 }
 
 .daily-perk {
@@ -129,9 +130,6 @@ hr {
   border-radius: 25px;
   border: ridge 5px goldenrod;
   box-shadow: 3px 3px goldenrod;
-  text-align: center;
-
-
 }
 
 .daily-title {
@@ -143,7 +141,6 @@ hr {
   padding: 5px 7px 5px 7px;
   margin: 0;
   border-radius: 25px;
-
 }
 
 .daily-events {
@@ -172,5 +169,14 @@ hr {
 .schedule-title {
   font-size: 40px;
   color: midnightblue;
-  text-align: center;
+  
+}
+
+.daily-image {
+  max-height: 35vh;
+  padding: 0;
+  margin: auto;
+  width: 50vw;
+  object-fit: fill;
+  display: block;
 }
