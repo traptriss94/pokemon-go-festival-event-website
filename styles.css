@@ -227,6 +227,85 @@ hr {
   align-items: center;
 }
 
-.vendor-image {
-  width: 
+.vendor-img {
+  display: block;
+  margin: 0 auto;
+  padding: 20px auto;
+  max-width: 90vw;
+  object-fit: contain;
+  max-height: 50vh;
+}
+
+.marketplace-container {
+  text-align: center;
+
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.vendor-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* 3 columns of equal width on desktop */
+.vendor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.vendor-card {
+  background-color: aliceblue;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.vendor-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.vendor-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: navy;
+  background-color: powderblue;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.vendor-card h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+}
+
+.vendor-card p {
+  margin: 0;
+  line-height: 1.5;
+  color: royalblue;
+}
+
+/* 2 columns on tablets */
+@media (max-width: 900px) {
+  .vendor-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 1 column on mobile phones */
+@media (max-width: 600px) {
+  .vendor-grid {
+    grid-template-columns: 1fr;
+  }
 }
