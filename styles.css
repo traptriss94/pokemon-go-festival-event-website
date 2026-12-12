@@ -473,3 +473,8 @@ hr {
   padding: 0 auto;
 }
 
+.submission-confirmation {
+  text-align: center;
+  display: flex;
+  align-items: center;
+}

@@ -52,12 +52,15 @@
 
                 <p>Is your business certified/licensed in your respective home state?</p><br>
 
-                <input type="radio" id="license" name="license" value="yes" checked><label for="yes">Yes</label>
-                <input type="radio" id="license" name="license" value="no"><label for="no">No</label><br>
+                <input type="radio" id="license-yes" name="license" value="yes" checked><label
+                    for="license-yes">Yes</label>
+                <input type="radio" id="license-no" name="license" value="no"><label for="license-no">No</label><br>
 
                 <p>Does your business require electricity to operate?</p>
-                <input type="radio" id="yes" name="electricity" value="yes"><label for="yes">Yes</label>
-                <input type="radio" id="no" name="electricity" value="no"><label for="no">No</label><br>
+                <input type="radio" id="electricity-yes" name="electricity" value="yes"><label
+                    for="electricity-yes">Yes</label>
+                <input type="radio" id="electricity-no" name="electricity" value="no"><label
+                    for="electricity-no">No</label><br>
 
                 <p>What days do you plan to operate during the festival? (Hours are 9am-9pm, please check all that
                     apply): </p><br>
@@ -68,8 +71,8 @@
 
                 <p>Do you require additional resources or set up time beyond what is stated in the regulations section?
                 </p>
-                <input type="radio" name="extra-yes" id="extra-yes" value="yes"><label for="extra-yes">Yes</label>
-                <input type="radio" name="extra-no" id="extra-no" value="no"><label for="extra-no">No</label><br>
+                <input type="radio" name="extra" id="extra-yes" value="yes"><label for="extra-yes">Yes</label>
+                <input type="radio" name="extra" id="extra-no" value="no"><label for="extra-no">No</label><br>
 
 
             </div>
@@ -79,7 +82,7 @@
                 <h2>Personal Information:</h2>
 
                 <label for="owner-name">Owner/Operator Full Name: </label>
-                <br><input type="text" name="owner-name" id="owner-name" required"><br>
+                <br><input type="text" name="owner-name" id="owner-name" required><br>
 
                 <label for="contact-number">Contact Phone Number: </label>
                 <br><input type="tel" id="contact-number" name="contact-number" required><br>
@@ -105,7 +108,7 @@
                 <input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" required><br>
 
             </div>
-            <button type="submit">Submit</button>
+            <button>Submit</button>
         </form>
         <div id="confirmationMessage" hidden></div>
     </main>
