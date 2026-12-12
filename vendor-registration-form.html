@@ -15,7 +15,7 @@
         <p>Please complete all required fields before hitting 'Submit' button.</p>
     </header>
     <main>
-        <form>
+        <form id="registrationForm">
             <div class="heading">
 
                 <h2>Business Information:</h2>
@@ -54,6 +54,21 @@
 
                 <input type="radio" id="license" name="license" value="yes" checked><label for="yes">Yes</label>
                 <input type="radio" id="license" name="license" value="no"><label for="no">No</label><br>
+
+                <p>Does your business require electricity to operate?</p>
+                <input type="radio" id="yes" name="electricity" value="yes"><label for="yes">Yes</label>
+                <input type="radio" id="no" name="electricity" value="no"><label for="no">No</label><br>
+
+                <p>What days do you plan to operate during the festival? (Hours are 9am-9pm, please check all that apply): </p><br>
+
+                <input type="checkbox" name="operating-friday" id="friday"><label for="friday">Friday</label>
+                <input type="checkbox" name="operating-saturday" id="saturday"><label for="saturday">Saturday</label>
+                <input type="checkbox" id="sunday" name="operating-sunday"><label for="sunday">Sunday</label><br>
+
+                <p>Do you require additional resources or set up time beyond what is stated in the regulations section?</p>
+                <input type="radio" name="extra-yes" id="extra-yes" value="yes"><label for="extra-yes">Yes</label>
+                <input type="radio" name="extra-no" id="extra-no" value="no"><label for="extra-no">No</label><br>
+
 
             </div>
 

@@ -28,10 +28,13 @@ form.addEventListener('submit', function(event) {
 // 3. Helper function to display the saved answers on the page
 function displayConfirmation(data) {
   confirmationBox.hidden = false;
+  confirmationBox.style.display = 'block';
   confirmationBox.innerHTML = `
+    <img src="transparents/thank-you-gift.png" class="flyer-img">
     <h3>Registration Saved!</h3>
-    <p><strong>Name:</strong> ${data.fullName}</p>
-    <p><strong>Address:</strong> ${data.street}, ${data.city}, ${data.state} ${data.zip}</p>
+    <p>You will receive a decision e-mail regarding your application from us after we have an opportunity to review it.</p>
+    <p><strong>Business Name:</strong> ${data.businessName}</p>
+    <p><strong>Owner Name:</strong> ${data.ownerName}</p>
     <button type="button" id="clearBtn">Clear Saved Data</button>
   `;
 
@@ -39,5 +42,6 @@ function displayConfirmation(data) {
   document.getElementById('clearBtn').addEventListener('click', () => {
     localStorage.removeItem('userSubmission');
     confirmationBox.hidden = true;
+    confirmationBox.style.display = 'none';
   });
 }
