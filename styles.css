@@ -1,20 +1,20 @@
 header {
   text-align: center;
-}
-
+} 
+  
 .flyer-img {
   display: block;
   margin: 0 auto;
   padding: 20px auto;
   max-width: 90vw;
-  object-fit: fill;
+  object-fit: contain;
   max-height: 50vh;
 }
 
 .flyer-img-two {
   display: block;
   margin: 0 auto;
-  padding: 0 auto;
+  padding: 0;
   max-width: 90vw;
   object-fit: fill;
   max-height: 50vh;
@@ -187,7 +187,6 @@ hr {
   transition: 0.3s;
   border: ridge 3px goldenrod;
   width: fit-content;
-  
 }
 
 .action-link:hover {
@@ -201,10 +200,9 @@ hr {
   max-width: 90vw;
   max-height: 25vh;
   width: fit-content;
-
 }
 
-.qaulifier {
+.qualifier {
   background-color: goldenrod;
   border-radius: 25px;
   overflow-wrap: break-word;
@@ -313,7 +311,6 @@ hr {
   border-radius: 999px;
   margin: 0 auto 1rem;
   width: fit-content;
-
 }
 
 .vendor-tag-food {
@@ -441,20 +438,23 @@ hr {
   color: forestgreen;
 }
 
- .vendor-bottom-img {
+.vendor-bottom-img {
   display: block;
   margin: 0 auto;
   padding: 0;
   max-width: 90vw;
-  object-fit: fill;
+  object-fit: cover;
   max-height: 25vh;
-  text-align: center;
+  align-items: center;
 }
 
 .rules-container {
+  display: block;
   max-width: 90vw;
   margin: 0 auto;
+  display: flex;
   text-align left;
+}
 
 .rules-container ul {
   display: block;
@@ -462,19 +462,120 @@ hr {
 }
 
 .rules-container h2 {
+  display: flex;
   text-align: center;
-}
-
-.registration-form {
-  text-align: center;
-  align-items: center;
-  max-width: 90vw;
-  margin: 0 auto;
-  padding: 0 auto;
 }
 
 .submission-confirmation {
   text-align: center;
-  display: flex;
+  display: inline-flex;
   align-items: center;
+}
+
+/* SPECIAL AREAS */
+
+.special-areas {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.special-areas-title {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* HABITAT GRID */
+
+.habitat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+/* INDIVIDUAL HABITAT CARDS */
+
+.habitat-card {
+  border: 3px solid navy;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+/* CLICKABLE HABITAT HEADER */
+
+.habitat-card summary {
+  padding: 18px;
+  background-color: darkred;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+/* REMOVE DEFAULT MARKER */
+
+.habitat-card summary::-webkit-details-marker {
+  display: none;
+}
+
+/* CUSTOM EXPAND/COLLAPSE INDICATOR */
+
+.habitat-card summary::after {
+  content: "＋";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card[open] summary::after {
+  content: "−";
+}
+
+/* POKEMON LIST */
+
+.habitat-content {
+  padding: 12px 25px;
+  background-color: papayawhip;
+}
+
+.habitat-content ul {
+  padding-left: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+}
+
+/* RARE HABITAT */
+
+.rare-habitat {
+  border-color: goldenrod;
+}
+
+.rare-habitat summary {
+  background-color: #302052;
+}
+
+.rare-label {
+  background-color: goldenrod;
+  color: #222;
+  font-size: 0.7rem;
+  padding: 4px 8px;
+  border-radius: 5px;
+  margin-left: 8px;
+  vertical-align: middle;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 650px) {
+  .habitat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .special-areas {
+    width: 95%;
+    padding: 10px;
+  }
 }
