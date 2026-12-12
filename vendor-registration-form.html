@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor Registration Form</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Vendor Application Form</h1>
+        <p>Please complete all required fields before hitting 'Submit' button.</p>
+    </header>
+    <main>
+        <form>
+            <div class="heading">
+
+                <h2>Business Information:</h2>
+
+                <br>
+
+            </div>
+
+            <div class="business-information">
+                <label for="business-name">Business Name: </label><br>
+                <input type="text" id="business-name" name="business-name" required><br>
+
+                <label for="business-type">Business Type: </label><br>
+
+                <select name="business-type" id="business-type" required>
+                    <option value="" hidden>Please Choose One</option>
+                    <option value="food" name="food">Food Vendor</option>
+                    <option value="drink" name="drink">Drink Vendor</option>
+                    <option value="retail" name="retail">Retail Business</option>
+                    <option value="other" name="other">Other</option>
+                </select>
+                <br>
+
+                <label for="business-description">Give a short description of what your vendor would be selling:
+                </label><br>
+
+                <textarea id="business-description" name="business-description" rows="5" cols="50"
+                    required></textarea><br>
+
+                <label for="website-link">Link to your business website page (Ebay/Etsy, Shopify, Facebook, etc.):
+                </label>
+                <br>
+                <input type="url" id="website-link" name="website-link" required><br>
+
+                <p>Is your business certified/licensed in your respective home state?</p><br>
+
+                <input type="radio" id="license" name="license" value="yes" checked><label for="yes">Yes</label>
+                <input type="radio" id="license" name="license" value="no"><label for="no">No</label><br>
+
+            </div>
+
+            <div class="personal-information">
+
+                <h2>Personal Information:</h2>
+
+                <label for="owner-name">Owner/Operator Full Name: </label>
+                <br><input type="text" name="owner-name" id="owner-name required"><br>
+
+                <label for="contact-number">Contact Phone Number: </label>
+                <br><input type="tel" id="contact-number" name="contact-number" required><br>
+
+                <label for="contact-email">Contact E-mail Address: </label>
+                <br><input type="email" id="contact-email" name="email" required><br>
+
+                <p>Business Address:</p><br>
+
+                <label for="street">Street Address</label><br>
+                <input type="text" id="street" name="street" autocomplete="address-line1" required><br>
+
+                <label for="apt">Apt, Suite, etc. (Optional)</label><br>
+                <input type="text" id="apt" name="apt" autocomplete="address-line2"><br>
+
+                <label for="city">City</label><br>
+                <input type="text" id="city" name="city" autocomplete="address-level2" required><br>
+
+                <label for="state">State</label><br>
+                <input type="text" id="state" name="state" autocomplete="address-level1" required><br>
+
+                <label for="zip">ZIP Code</label><br>
+                <input type="text" id="zip" name="zip" autocomplete="postal-code" inputmode="numeric" required><br>
+
+            </div>
+            <button type="submit">Submit</button>
+        </form>
+        <div id="confirmationMessage" hidden></div>
+    </main>
+
+    <footer>
+    </footer>
+</body>
+
+
+
+
+</html>
