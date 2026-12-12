@@ -450,3 +450,26 @@ hr {
   max-height: 25vh;
   text-align: center;
 }
+
+.rules-container {
+  max-width: 90vw;
+  margin: 0 auto;
+  text-align left;
+
+.rules-container ul {
+  display: block;
+  padding-left: 20px;
+}
+
+.rules-container h2 {
+  text-align: center;
+}
+
+.registration-form {
+  text-align: center;
+  align-items: center;
+  max-width: 90vw;
+  margin: 0 auto;
+  padding: 0 auto;
+
+}
