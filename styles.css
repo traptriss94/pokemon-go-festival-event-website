@@ -781,7 +781,9 @@ hr {
   border: 3px solid navy;
   border-radius: 12px;
   background-color: papayawhip;
-  overflow: hidden;
+  max-width: 100vw;
+  box-sizing: border-box;
+  display: block;
 }
 
 /* CLICKABLE HEADERS */
@@ -795,10 +797,13 @@ hr {
   cursor: pointer;
   list-style: none;
   text-align: center;
+  max-width: 100%;
+  display: block;
+  box-sizing: border-box;
 }
 
 .research-card summary::-webkit-details-marker {
-  display: none;
+  display: block;
 }
 
 /* EXPAND / COLLAPSE SYMBOL */
@@ -827,7 +832,6 @@ hr {
   background-color: cornsilk;
   border-radius: 8px;
   border: 1px solid goldenrod;
-
 }
 
 .research-content ul {
@@ -864,10 +868,32 @@ hr {
 }
 
 /* FINAL ASTRAL RESEARCH STEP */
+.astral-research {
+  border: 5px solid transparent;
+  border-image: url("transparents/sun-and-moon.png") 450 500 / 1000px 175px / 2.225rem 2;
+  background-clip: padding-box;
+  position: relative;
+  background-size: 100% auto;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  min-height: 12vh;
+  max-width: 100%;
+  padding: 0;
+  display: block;
+  margin: 20px auto;
+  background-color: burlywood;
+  box-sizing: border-box;
+  width: 100%;
+}
 
 .astral-research summary {
   background-color: indigo;
   border: 5px double gold;
+  border-radius: 8px;
+  max-width: 100%;
+  display: block;
+  background-size: 100% auto;
+  width: fill;
 }
 
 .astral-rewards {
@@ -882,13 +908,11 @@ hr {
 
 @media (max-width: 650px) {
 
-  .research-grid {
-    grid-template-columns: 1fr;
-  }
-
   .special-research {
-    width: 95%;
+    width: 100%;
     padding: 10px;
+    display: block;
+    box-sizing: border-box;
   }
 
 }
