@@ -618,7 +618,6 @@ hr {
   font-weight: bold;
   font-size: 1.15rem;
   cursor: pointer;
-  list-style: none;
   text-align: center;
 }
 
@@ -630,8 +629,8 @@ hr {
   color: white;
   font-weight: bold;
   font-size: 1.15rem;
-  cursor: pointer;
   list-style: none;
+  cursor: pointer;
   text-align: center;
 }
 
@@ -649,7 +648,6 @@ hr {
   font-weight: bold;
   font-size: 1.15rem;
   cursor: pointer;
-  list-style: none;
   text-align: center;
 }
 
@@ -667,8 +665,39 @@ hr {
   font-weight: bold;
   font-size: 1.15rem;
   cursor: pointer;
-  list-style: none;
   text-align: center;
+}
+
+.habitat-card9 {
+  border: 5px double aquamarine;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.habitat-card9 summary {
+  padding: 18px;
+  background-color: lightseagreen;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.habitat-card10 {
+  border: 5px double limegreen;
+  border-radius: 12px;
+  background-color; papayawhip;
+  overflow: hidden;
+}
+
+.habitat-card10 summary {
+  padding: 18px;
+  background-color: lightgreen;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
 }
 
 /* REMOVE DEFAULT MARKER */
@@ -799,6 +828,34 @@ hr {
   font-size: 1.2rem;
 }
 
+.habitat-card9 summary::-webkit-details-marker {
+  display: none;
+}
+
+.habitat-card9[open] summary::after {
+  content: "-";
+}
+
+.habitat-card9 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card10 summary::-webkit-details-marker {
+  display: none;
+}
+
+.habitat-card10[open] summary::after {
+  content: "-";
+}
+
+.habitat-card10 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
 /* POKEMON LIST */
 
 .habitat-content1 {
@@ -878,8 +935,7 @@ hr {
   padding-left: 25px;
   margin: 5px 0;
   line-height: 1.8;
-  color: darkorange;
-  list-style: none;
+  color: sienna;
   background-color: peachpuff;
   border-radius: 25px;
   border: 1px solid orange;
@@ -910,10 +966,39 @@ hr {
   margin: 5px 0;
   line-height: 1.8;
   color: firebrick;
-  list-style: none;
   background-color: mistyrose;
   border-radius: 25px;
   border: 1px solid firebrick;
+}
+
+.habitat-content9 {
+  padding: 12px 15px;
+  background-color: papaya whip;
+}
+
+.habitat-content9 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: navy;
+  background-color: lightcyan;
+  border-radius: 25px;
+  border: 1px solid lightseagreen;
+}
+
+.habitat-content10 {
+  padding: 12px; 
+  background-color: papayawhip;
+}
+
+.habitat-content10 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkgreen;
+  background-color: honeydew;
+  border-radius: 25px;
+  border: 1px solid limegreen;
 }
 
 /* RARE HABITAT */
