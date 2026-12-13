@@ -478,20 +478,30 @@ hr {
   width: 80%;
   max-width: 90vw;
   margin: 40px auto;
-  padding: 20px;
+  padding: 25px;
 }
 
 .special-areas-title {
   text-align: center;
-  margin-bottom: 20px;
+  margin-top: 0;
+  margin-bottom: 25px;
+  margin-left: auto;
+  margin-right: auto;
   border: 10px solid transparent;
-  border-image: url("transparents/pokemon-transparent-border.png") 185 / 75px / 0 stretch;
+  border-image: url("transparents/pokemon-transparent-border.png") 175 /75px / 1.5 1;
   background-clip: padding-box;
   max-width: 80vw;
-  padding: 25px;
+  padding: 0 25px;
   display: block;
-  margin: 25px auto;
   background-color: burlywood;
+}
+
+.special-areas h2 {
+  color: midnightblue;
+  background-color: ivory;
+  border-radius: 2px;
+  border: 2px solid black;
+  box-shadow: 8px 6px 6px #8a520e;
 }
 
 /* HABITAT GRID */
@@ -751,13 +761,26 @@ hr {
 .special-research {
   width: 90%;
   max-width: 90vw;
-  margin: 40px auto;
-  padding: 20px;
+  margin: 0 auto;
+  padding: 0;
+  align-items: center;
+  text-align: center;
 }
 
 .research-title {
   text-align: center;
   margin: 20px auto;
+  color: darkgreen;
+
+}
+
+.research-title-paper {
+  background-color: ivory;
+  border-radius: 2px;
+  border: 2px solid black;
+  box-shadow: 8px 6px 6px #8a520e;
+  margin: 25px auto;
+  padding: 10px;
 }
 
 .research-subtitle {
@@ -910,9 +933,15 @@ hr {
 
   .special-research {
     width: 100%;
-    padding: 10px;
     display: block;
     box-sizing: border-box;
+    padding-top: 25px;
   }
 
+}
+
+.special-research p {
+  color: #331e04;
+  font-size: 1rem;
+  font-weight: bold;
 }
