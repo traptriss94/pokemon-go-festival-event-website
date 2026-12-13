@@ -594,6 +594,26 @@ hr {
   list-style: none;
   text-align: center;
 }
+
+.habitat-card5 {
+  border: 5px double indianred;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+/* CLICKABLE HABITAT HEADER */
+
+.habitat-card5 summary {
+  padding: 18px;
+  background-color: firebrick;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
 /* REMOVE DEFAULT MARKER */
 
 .habitat-card1 summary::-webkit-details-marker {
@@ -659,6 +679,22 @@ hr {
 .habitat-card4[open] summary::after {
   content: "−";
 }
+
+.habitat-card5 summary::-webkit-details-marker {
+  display: none;
+}
+
+/* CUSTOM EXPAND/COLLAPSE INDICATOR */
+
+.habitat-card5 summary::after {
+  content: "＋";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card5[open] summary::after {
+  content: "−";
+}
 /* POKEMON LIST */
 
 .habitat-content1 {
@@ -722,7 +758,7 @@ hr {
   padding-left: 25px;
   margin: 5px 0;
   line-height: 1.8;
-  color: indigo;
+  color: darkred;
   list-style: none;
 }
 /* RARE HABITAT */
@@ -952,4 +988,20 @@ hr {
   font-weight: bold;
   padding: 0;
   margin: 0;
+}
+
+.special-research img {
+  padding-bottom: 30px;
+}
+
+.info-image {
+  display: inline;
+  align-items: center;
+  justify-content: center;
+  padding: 0 25px;
+  max-width: 35%;
+  width: max-content;
+  height: max-content;
+  max-height: 50%;
+  margin: 25px auto 0 auto;
 }
