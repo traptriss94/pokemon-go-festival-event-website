@@ -475,29 +475,36 @@ hr {
 /* SPECIAL AREAS */
 
 .special-areas {
-  width: 90%;
-  max-width: 1100px;
+  width: 80%;
+  max-width: 90vw;
   margin: 40px auto;
   padding: 20px;
 }
 
 .special-areas-title {
   text-align: center;
-  margin-bottom: 25px;
+  margin-bottom: 20px;
+  border: 10px solid transparent;
+  border-image: url("transparents/pokemon-transparent-border.png") 185 / 75px / 0 stretch;
+  background-clip: padding-box;
+  max-width: 80vw;
+  padding: 25px;
+  display: block;
+  margin: 25px auto;
+  background-color: burlywood;
 }
 
 /* HABITAT GRID */
 
 .habitat-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
   gap: 18px;
 }
 
 /* INDIVIDUAL HABITAT CARDS */
 
-.habitat-card {
-  border: 3px solid navy;
+.habitat-card1 {
+  border: 5px double darkseagreen;
   border-radius: 12px;
   background-color: papayawhip;
   overflow: hidden;
@@ -505,9 +512,9 @@ hr {
 
 /* CLICKABLE HABITAT HEADER */
 
-.habitat-card summary {
+.habitat-card1 summary {
   padding: 18px;
-  background-color: darkred;
+  background-color: seagreen;
   color: white;
   font-weight: bold;
   font-size: 1.15rem;
@@ -516,37 +523,196 @@ hr {
   text-align: center;
 }
 
+.habitat-card2 {
+  border: 5px double olivedrab;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+/* CLICKABLE HABITAT HEADER */
+
+.habitat-card2 summary {
+  padding: 18px;
+  background-color: darkolivegreen;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+.habitat-card3 {
+  border: 5px double palevioletred;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+/* CLICKABLE HABITAT HEADER */
+
+.habitat-card3 summary {
+  padding: 18px;
+  background-color: mediumvioletred;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+.habitat-card4 {
+  border: 5px double turquoise;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+/* CLICKABLE HABITAT HEADER */
+
+.habitat-card4 summary {
+  padding: 18px;
+  background-color: lightseagreen;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
 /* REMOVE DEFAULT MARKER */
 
-.habitat-card summary::-webkit-details-marker {
+.habitat-card1 summary::-webkit-details-marker {
   display: none;
 }
 
 /* CUSTOM EXPAND/COLLAPSE INDICATOR */
 
-.habitat-card summary::after {
+.habitat-card1 summary::after {
   content: "＋";
   float: right;
   font-size: 1.2rem;
 }
 
-.habitat-card[open] summary::after {
+.habitat-card1[open] summary::after {
   content: "−";
 }
 
-/* POKEMON LIST */
-
-.habitat-content {
-  padding: 12px 25px;
-  background-color: papayawhip;
+.habitat-card2 summary::-webkit-details-marker {
+  display: none;
 }
 
-.habitat-content ul {
+/* CUSTOM EXPAND/COLLAPSE INDICATOR */
+
+.habitat-card2 summary::after {
+  content: "＋";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card2[open] summary::after {
+  content: "−";
+}
+
+.habitat-card3 summary::-webkit-details-marker {
+  display: none;
+}
+
+/* CUSTOM EXPAND/COLLAPSE INDICATOR */
+
+.habitat-card3 summary::after {
+  content: "＋";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card3[open] summary::after {
+  content: "−";
+}
+
+.habitat-card4 summary::-webkit-details-marker {
+  display: none;
+}
+
+/* CUSTOM EXPAND/COLLAPSE INDICATOR */
+
+.habitat-card4 summary::after {
+  content: "＋";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card4[open] summary::after {
+  content: "−";
+}
+/* POKEMON LIST */
+
+.habitat-content1 {
+  padding: 12px 25px;
+  background-color: burlywood;
+}
+
+.habitat-content1 ul {
   padding-left: 25px;
   margin: 5px 0;
   line-height: 1.8;
+  color: darkgreen;
+  list-style: none;
 }
 
+.habitat-content2 {
+  padding: 12px 25px;
+  background-color: burlywood;
+}
+
+.habitat-content2 ul {
+  padding-left: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkgreen;
+  list-style: none;
+}
+
+.habitat-content3 {
+  padding: 12px 25px;
+  background-color: burlywood;
+}
+
+.habitat-content3 ul {
+  padding-left: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: mediumvioletred;
+  list-style: none;
+}
+
+.habitat-content4 {
+  padding: 12px 25px;
+  background-color: burlywood;
+}
+
+.habitat-content4 ul {
+  padding-left: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkcyan;
+  list-style: none;
+}
+
+.habitat-content5 {
+  padding: 12px 25px;
+  background-color: burlywood;
+}
+
+.habitat-content5 ul {
+  padding-left: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: indigo;
+  list-style: none;
+}
 /* RARE HABITAT */
 
 .rare-habitat {
@@ -554,11 +720,11 @@ hr {
 }
 
 .rare-habitat summary {
-  background-color: #302052;
+  background-color: indigo;
 }
 
 .rare-label {
-  background-color: goldenrod;
+  background-color: gold;
   color: #222;
   font-size: 0.7rem;
   padding: 4px 8px;
@@ -569,7 +735,7 @@ hr {
 
 /* MOBILE LAYOUT */
 
-@media (max-width: 650px) {
+@media (max-width: 1000px) {
   .habitat-grid {
     grid-template-columns: 1fr;
   }
@@ -578,4 +744,151 @@ hr {
     width: 95%;
     padding: 10px;
   }
+}
+
+/* PROFESSOR'S SPECIAL RESEARCH */
+
+.special-research {
+  width: 90%;
+  max-width: 90vw;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.research-title {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.research-subtitle {
+  text-align: center;
+  color: indigo;
+  margin-top: 5px;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+/* RESEARCH GRID */
+
+.research-grid {
+  display: grid;
+  gap: 18px;
+}
+
+/* RESEARCH CARDS */
+
+.research-card {
+  border: 3px solid navy;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+/* CLICKABLE HEADERS */
+
+.research-card summary {
+  padding: 18px;
+  background-color: darkgoldenrod;
+  color: white;
+  font-weight: bold;
+  font-size: 1.05rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+.research-card summary::-webkit-details-marker {
+  display: none;
+}
+
+/* EXPAND / COLLAPSE SYMBOL */
+
+.research-card summary::after {
+  content: "＋";
+  float: right;
+}
+
+.research-card[open] summary::after {
+  content: "−";
+}
+
+/* RESEARCH CONTENT */
+
+.research-content {
+  padding: 12px 20px 20px;
+  background-color: burlywood;
+  color:firebrick;
+  font-weight: bold;
+}
+
+.research-content h4 {
+  color: midnightblue;
+  margin-bottom: 8px;
+  background-color: cornsilk;
+  border-radius: 8px;
+  border: 1px solid goldenrod;
+
+}
+
+.research-content ul {
+  padding-left: 22px;
+  line-height: 1.8;
+  background-color: peachpuff;
+  border: 2px solid darkgoldenrod;
+  border-radius: 8px;
+}
+
+.research-content li {
+  margin-bottom: 6px;
+}
+
+/* COMPLETION REWARDS */
+
+.completion-rewards {
+  background-color: #f3dfb7;
+  border: 2px solid darkgoldenrod;
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin-top: 18px;
+  color: darkgoldenrod;
+  font-weight: bold;
+}
+
+.completion-rewards h4 {
+  color: saddlebrown;
+  margin-top: 5px;
+}
+
+.completion-rewards > li {
+  border: 2px solid gold;
+}
+
+/* FINAL ASTRAL RESEARCH STEP */
+
+.astral-research summary {
+  background-color: indigo;
+  border: 5px double gold;
+}
+
+.astral-rewards {
+  background-color: #e5d9f5;
+}
+
+.astral-rewards h4 {
+  color: #48246f;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .special-research {
+    width: 95%;
+    padding: 10px;
+  }
+
 }
