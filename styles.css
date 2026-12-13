@@ -596,7 +596,14 @@ hr {
 }
 
 .habitat-card5 {
-  border: 5px double indianred;
+  border: 5px double indigo;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.habitat-card6 {
+  border: 5px double lightsalmon;
   border-radius: 12px;
   background-color: papayawhip;
   overflow: hidden;
@@ -604,8 +611,57 @@ hr {
 
 /* CLICKABLE HABITAT HEADER */
 
+.habitat-card6 summary {
+  padding: 18px;
+  background-color: coral;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+/* CLICKABLE HABITAT HEADER */
+
 .habitat-card5 summary {
   padding: 18px;
+  background-color: indigo;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+.habitat-card7 {
+  border: 5px double gold;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.habitat-card7 summary {
+  padding: 18px;
+  background-color: goldenrod;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+}
+
+.habitat-card8 {
+  border: 5px double firebrick;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.habitat-card8 summary {
+  padding: 18px; 
   background-color: firebrick;
   color: white;
   font-weight: bold;
@@ -614,6 +670,7 @@ hr {
   list-style: none;
   text-align: center;
 }
+
 /* REMOVE DEFAULT MARKER */
 
 .habitat-card1 summary::-webkit-details-marker {
@@ -695,6 +752,53 @@ hr {
 .habitat-card5[open] summary::after {
   content: "−";
 }
+
+.habitat-card6 summary::-webkit-details-marker {
+  display: none;
+}
+
+/* CUSTOM EXPAND/COLLAPSE INDICATOR */
+
+.habitat-card6 summary::after {
+  content: "＋";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card6[open] summary::after {
+  content: "−";
+}
+
+.habitat-card7 summary::-webkit-details-marker {
+  display: none;
+}
+
+/* CUSTOM EXPAND/COLLAPSE INDICATOR */
+
+.habitat-card7 summary::after {
+  content: "＋";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.habitat-card7[open] summary::after {
+  content: "−";
+}
+
+.habitat-card8 summary::-webkit-details-marker {
+  display: none;
+}
+
+.habitat-card8[open] summary::after {
+  content: "-";
+}
+
+.habitat-card8 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
 /* POKEMON LIST */
 
 .habitat-content1 {
@@ -742,7 +846,7 @@ hr {
 }
 
 .habitat-content4 ul {
-  padding-left: 25px;
+  padding-right: 25px;
   margin: 5px 0;
   line-height: 1.8;
   color: darkcyan;
@@ -755,12 +859,63 @@ hr {
 }
 
 .habitat-content5 ul {
+  margin: 5px 0;
+  padding-right: 25px;
+  line-height: 1.8;
+  color: indigo;
+  list-style: none;
+  background-color: lavender;
+  border-radius: 25px;
+  border: 1px solid goldenrod;
+}
+
+.habitat-content6 {
+  padding: 12px 25px;
+  background-color: papayawhip;
+}
+
+.habitat-content6 ul {
   padding-left: 25px;
   margin: 5px 0;
   line-height: 1.8;
-  color: darkred;
+  color: darkorange;
   list-style: none;
+  background-color: peachpuff;
+  border-radius: 25px;
+  border: 1px solid orange;
 }
+
+.habitat-content7 {
+  padding: 12px 25px;
+  background-color: papayawhip;
+}
+
+.habitat-content7 ul {
+  padding-left: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkgoldenrod;
+  background-color: lemonchiffon;
+  border-radius: 25px;
+  border: 1px solid darkgoldenrod;
+}
+
+.habitat-content8 {
+  padding: 12px 15px;
+  background-color: papayawhip;
+}
+
+.habitat-content8 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: firebrick;
+  list-style: none;
+  background-color: mistyrose;
+  border-radius: 25px;
+  border: 1px solid firebrick;
+}
+
 /* RARE HABITAT */
 
 .rare-habitat {
