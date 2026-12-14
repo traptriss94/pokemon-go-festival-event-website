@@ -607,6 +607,7 @@ hr {
   border-radius: 12px;
   background-color: papayawhip;
   overflow: hidden;
+  margin: 10px auto;
 }
 
 /* CLICKABLE HABITAT HEADER */
@@ -639,6 +640,7 @@ hr {
   border-radius: 12px;
   background-color: papayawhip;
   overflow: hidden;
+  margin: 10px auto;
 }
 
 .habitat-card7 summary {
@@ -656,6 +658,7 @@ hr {
   border-radius: 12px;
   background-color: papayawhip;
   overflow: hidden;
+  margin: 10px auto;
 }
 
 .habitat-card8 summary {
@@ -673,6 +676,7 @@ hr {
   border-radius: 12px;
   background-color: papayawhip;
   overflow: hidden;
+  margin: 5px 0 0 0;
 }
 
 .habitat-card9 summary {
@@ -689,7 +693,7 @@ hr {
   border-radius: 12px;
   background-color; papayawhip;
   overflow: hidden;
-  margin-bottom: 25px;
+  margin: 0 0 20px 0;
 }
 
 .habitat-card10 summary {

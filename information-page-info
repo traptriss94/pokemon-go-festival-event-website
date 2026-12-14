@@ -26,7 +26,7 @@ General gameplay bonuses that apply throughout the event.
 - Increased chance of receiving 7 km eggs.
 - Bonus research encounters for completing daily activities.
 
-3. Battle Bonuses - card5 (red)
+3. Battle Bonuses - card8 (red)
 Bonuses for trainers participating in battles and competitive activities.
 - 2× Stardust from Trainer Battles.
 - Increased GO Battle League reward encounters.
@@ -80,7 +80,7 @@ Features:
 - Pokémon-themed photo opportunities.
 - Daily Recovery Station challenges and rewards.
 
-- The Trading Outpost
+- The Trading Outpost - card6 (orange)
 
 Description:
 
@@ -95,7 +95,7 @@ Features:
 - Pokémon Collection Show-and-Tell.
 - Trading Tips & Trainer Assistance.
 
-- The Trainer Workshop
+- The Trainer Workshop 
 
 Description:
 
@@ -110,7 +110,7 @@ Features:
 - Festival Souvenir Crafting.
 - Rotating Daily Craft Challenges.
 
-- Trainer Battle Arena
+- Trainer Battle Arena 
 
 Description:
 
@@ -176,3 +176,35 @@ Rotom's Information Station	Your Adventure Starts Here!
 One thing I'd consider: Since your festival is designed around an actual physical event at Port Royal Lions Club Park, I'd distinguish between actual physical amenities (charging stations, seating, crafts, first aid) and in-game Pokémon GO activities. That makes the website feel like a realistic event guide rather than just a list of game bonuses.
 
 You could even use small icons beside each feature to distinguish physical amenities from in-game activities.
+
+
+
+
+
+
+
+
+
+Festival Exclusive Rewards:
+Special Battle Bonuses = habitat-card8
+Special Trading Bonuses = habitat-card6
+Team Challenge Bonuses = habitat-card7
+Special Perks = habitat-card9
+Special Bonuses = habitat-card10
+
+Habitats:
+Viridian Forest = habitat-card1
+Jade Hollow = habitat-card2
+Glimwood Tangle = habitat-card3
+Cerulean Shores = habitat-card4
+Astral Overlook = habitat-card5
+
+Trainer Services:
+Pokemon Recover Center = service-card1
+Trading Outpost = service-card2
+Battle Arena = service-card3
+Trainer Workshop = service-card4
+Rotom's Station = service-card5
+Team Lounges = service-card6
+
+
