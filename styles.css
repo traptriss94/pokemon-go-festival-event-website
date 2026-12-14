@@ -1533,8 +1533,8 @@ hr {
 
 .free-wifi {
   display: block;
-  fit-content: contain;
-  width: 100%;
-  max-height: 25vh;
+  max-height: 12vh;
+  max-width: 35vw;
+  margin: 0 auto;
 }
 
