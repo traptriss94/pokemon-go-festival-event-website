@@ -689,6 +689,7 @@ hr {
   border-radius: 12px;
   background-color; papayawhip;
   overflow: hidden;
+  margin-bottom: 25px;
 }
 
 .habitat-card10 summary {
@@ -699,6 +700,104 @@ hr {
   font-size: 1.15rem;
   cursor: pointer;
 }
+
+.service-card1 {
+  border: 5px double mediumorchid;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.service-card1 summary {
+  padding: 18px;
+  background-color: plum;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.service-card2 {
+  border: 5px double deepskyblue;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.service-card2 summary {
+  padding: 18px;
+  background-color: skyblue;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.service-card3 {
+  border: 5px double mediumspringgreen;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.service-card3 summary {
+  padding: 18px;
+  background-color: lightgreen;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.service-card4 {
+  border: 5px double red;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.service-card4 summary {
+  padding: 18px;
+  background-color: tomato;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.service-card5 {
+  border: 5px double darkgoldenrod;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+}
+
+.service-card5 summary {
+  padding: 18px;
+  background-color: goldenrod;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
+.service-card6 {
+  border: 5px double deeppink;
+  border-radius: 12px;
+  background-color: papayawhip;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.service-card6 summary {
+  padding: 18px;
+  background-color: hotpink;
+  color: white;
+  font-weight: bold;
+  font-size: 1.15rem;
+  cursor: pointer;
+}
+
 
 /* REMOVE DEFAULT MARKER */
 
@@ -856,6 +955,91 @@ hr {
   font-size: 1.2rem;
 }
 
+.service-card1 summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-card1[open] summary::after {
+  content: "-";
+}
+
+.service-card1 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.service-card2 summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-card2[open] summary::after {
+  content: "-";
+}
+
+.service-card2 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.service-card3  summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-card3[open] summary::after {
+  content: "-";
+}
+
+.service-card3 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.service-card4 summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-card4[open] summary::after {
+  content: "-";
+}
+
+.service-card4 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.service-card5  summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-card5[open] summary::after {
+  content: "-";
+}
+
+.service-card5 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
+.service-card6 summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-card6[open] summary::after {
+  content: "-";
+}
+
+.service-card6 summary::after {
+  content: "+";
+  float: right;
+  font-size: 1.2rem;
+}
+
+
 /* POKEMON LIST */
 
 .habitat-content1 {
@@ -999,6 +1183,96 @@ hr {
   background-color: honeydew;
   border-radius: 25px;
   border: 1px solid limegreen;
+}
+
+.service-content1 {
+  padding: 12px;
+  background-color: papayawhip;
+}
+
+.service-content1 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkorchid;
+  background-color: lavenderblush;
+  border-radius: 25px;
+  border: 1px solid violet;
+}
+
+.service-content2 {
+  padding: 12px;
+  background-color: papayawhip;
+}
+
+.service-content2 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: navy;
+  background-color: lightblue;
+  border-radius: 25px;
+  border: 1px solid deepskyblue;
+}
+
+.service-content3 {
+  padding: 12px;
+  background-color: papayawhip;
+}
+
+.service-content3 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkgreen;
+  background-color: palegreen;
+  border-radius: 25px;
+  border: 1px solid mediumgreen;
+}
+
+.service-content4 {
+  padding: 12px;
+  background-color: papayawhip;
+}
+
+.service-content4 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkred;
+  background-color: lightsalmon;
+  border-radius: 25px;
+  border: 1px solid firebrick;
+}
+
+.service-content5 {
+  padding: 12px;
+  background-color: papayawhip;
+}
+
+.service-content5 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: darkgoldenrod;
+  background-color: khaki;
+  border-radius: 25px;
+  border: 1px solid gold;
+}
+
+.service-content6 {
+  padding: 12px;
+  background-color: papayawhip;
+}
+
+.service-content6 ul {
+  padding-right: 25px;
+  margin: 5px 0;
+  line-height: 1.8;
+  color: mediumvioletred;
+  background-color: lightpink;
+  border-radius: 25px;
+  border: 1px solid deeppink;
 }
 
 /* RARE HABITAT */
@@ -1245,3 +1519,18 @@ hr {
   max-height: 50%;
   margin: 25px auto 0 auto;
 }
+
+.festival-exclusive-images {
+  display: block;
+  width: max-content;
+  height: max-content;
+  margin: 40px auto 0 auto;
+}
+
+.free-wifi {
+  display: block;
+  fit-content: contain;
+  width: 100%;
+  max-height: 25vh;
+}
+
